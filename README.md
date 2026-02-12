@@ -1,6 +1,6 @@
 # Winna Scam: Facts, Transparency, and What Players Should Know
 
-When people search for **“winna scam”**, they are usually trying to understand whether the crypto casino **:contentReference[oaicite:0]{index=0}** is legitimate, how it operates, and what level of transparency it offers. This article provides a **neutral, fact-based overview** using publicly available information so readers can make their own informed decisions.
+When people search for **“winna scam”**, they are usually trying to understand whether the crypto casino is legitimate, how it operates, and what level of transparency it offers. This article provides a **neutral, fact-based overview** using publicly available information so readers can make their own informed decisions.
 
 ---
 
